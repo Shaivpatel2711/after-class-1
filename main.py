@@ -1,6 +1,6 @@
-# after class
-number = int(input("type a number : "))
-square = number**0.5
-ans = square
-print(" square root is :" ,square)
-print("square root of the number is :" ,ans)
+a = ("Congratualation on your hundred percent")
+b = (" no congratulations on your 24 percent")
+if int(input("Enter your score: ")) == 100:
+    print(a)
+else:
+    print(b)
